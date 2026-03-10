@@ -1,0 +1,43 @@
+# Backend (Maven)
+backend/classroom/target/
+backend/classroom/.classpath
+backend/classroom/.project
+backend/classroom/.settings/
+backend/classroom/*.jar
+backend/classroom/bin/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Frontend (Node)
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/build/
+frontend/coverage/
+
+# Logs
+logs/
+*.log
+
+# System files
+.DS_Store
